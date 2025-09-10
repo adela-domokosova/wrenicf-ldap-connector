@@ -92,6 +92,7 @@
     </issueManagement>
 
     <properties>
+        <sonar.organization>adela-domokosova</sonar.organization>
         <connectorPackage>org.identityconnectors.ldap</connectorPackage>
         <connectorClass>LdapConnector</connectorClass>
         <framework.compatibilityVersion>1.5</framework.compatibilityVersion>
